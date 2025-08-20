@@ -1,0 +1,11 @@
+{
+  "name": "code",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "echo 'Development server would start here'",
+    "build": "echo 'Build would happen here'",
+    "test": "echo 'Tests would run here'"
+  }
+}
