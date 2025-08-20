@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "npm run dev",
-    "dev": "echo 'Development server would start here'",
+    "dev": "http-server . -p 4200 -c-1",
     "build": "echo 'Build would happen here'",
     "test": "echo 'Tests would run here'"
   }
