@@ -1,0 +1,40 @@
+<aside class="sidebar" [class.open]="isOpen">
+  <div class="sidebar-header">
+    <div class="logo">
+      <span class="logo-icon">🏢</span>
+      <span class="logo-text" *ngIf="isOpen">Cotecna</span>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <ul class="nav-list">
+      <li class="nav-item" *ngFor="let item of menuItems">
+        <a 
+          [routerLink]="item.route" 
+          class="nav-link"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{exact: item.route === '/'}"
+          (click)="closeSidebarOnMobile()">
+          <span class="nav-icon">{{item.icon}}</span>
+          <span class="nav-label" *ngIf="isOpen">{{item.label}}</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="sidebar-footer" *ngIf="isOpen">
+    <div class="user-info">
+      <div class="user-avatar">👤</div>
+      <div class="user-details">
+        <div class="user-name">User Name</div>
+        <div class="user-role">Administrator</div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<div 
+  class="sidebar-overlay" 
+  [class.active]="isOpen" 
+  (click)="onToggleSidebar()">
+</div>
